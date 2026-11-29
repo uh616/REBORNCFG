@@ -1,9 +1,5 @@
-hysteria2://Yuike2026cat@43.130.234.128:8443?sni=43-130-234-128.sslip.io#JP
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?sni=https%3A#%F0%9F%A4%A996%40oneclickvpnkeys
+hy2://oracle_hy2_pass_2026@129.225.181.46:8443?sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5218802%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FL
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&sni=promo.betust.net#@V2ray_Collector
-hysteria2://8d70435f-55c2-4ca6-90ad-f107073575a8@tw.d3x7.biz:10543?security=tls&alpn=h3&insecure=0&sni=res.d3x7.biz#4FreeIran-b33b0aca00
-hysteria2://87bb2ac4-b7a1-0001-b11d-2107709ea6cb@136.148.83.69:443?sni=szqbx-ru-77dc.my-fade.cloud#FR
-hy2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?#SE
-hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@de2.substituteme.space:443?sni=de2.substituteme.space&security=tls#@V2ray_Collector
 hysteria2://7ltdv0p-ThUzWHLNKwejOnmWRVfgq7gswzL34GP_7n8@der.substituteme.space:443?security=tls&insecure=0&sni=der.substituteme.space#@OutlineReleasedKey
-hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?security=tls&alpn=h3&insecure=0&sni=hy-chi.velo-vpn.org#4Nika-f09afa116a
+hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@de2.substituteme.space:443?sni=de2.substituteme.space&security=tls#@V2ray_Collector
+hysteria2://6260affa-b5c5-4bf5-9968-a172032ffd5d@84.54.44.219:9447?security=tls&alpn=h3&insecure=0&sni=hy-chi.velo-vpn.org#Бесплатный
