@@ -1,5 +1,11 @@
-hysteria2://44e76f8c-7362-11ec-bb74-f23c9164ca5d@64.32.13.230:443?sni=9507c324-tnhmo0-tohhws-zn8y.los.hyhuawei.com#%5BOpenRay%5D%20%F0%9F%87%BA%F0%9F%87%B8US-1133
-hy2://8bb68d04-6973-11ee-b518-f23c9164ca5d@99f501e5-tpneo0-tpv2b9-1o8ak.sg7.hyhuawei.com:443?sni=99f501e5-tpneo0-tpv2b9-1o8ak.sg7.hyhuawei.com#SG
-hy2://51362ab6-b5e6-11ea-ad28-f23c913c8d2b@37d03a22-tpneo0-u6ibws-wujn.nw4.hyhuawei.com:443?sni=37d03a22-tpneo0-u6ibws-wujn.nw4.hyhuawei.com#%5BOpenRay%5D%20%F0%9F%8C%90XX-765
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?security=tls&insecure=0&sni=mother-earth.fyi#ᴛᴇʟᴇɢʀᴀᴍ
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.38:13337?security=tls&amp;insecure=0&amp;sni=mother-earth.fyi#%40vasl_bashim
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443?sni=vpn-us-004.fastervpn.world#%E1%B4%9B%E1%B4%87%CA%9F%E1%B4%87%C9%A2%CA%80%E1%B4%80%E1%B4%8D%20%C9%AA%E1%B4%85%20%3D%20%40%EA%9C%B0xx%C9%B4%E1%B4%87%E1%B4%9B%F0%9F%90%9E
+hy2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8230832%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FL
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&sni=promo.betust.net#@V2ray_Collector
+hy2://oracle_hy2_pass_2026@129.225.181.46:8443?sni=bing.com#%F0%9F%87%AF%F0%9F%87%B5218802%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FL
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?security=tls&sni=promo.betust.net#@V2ray_Collector
+hy2://526a1128-7487-11ee-9bca-f23c913c8d2b@aecfea9b-tmm5c0-tpw4i4-1pckg.nw4.hyhuawei.com:443?sni=aecfea9b-tmm5c0-tpw4i4-1pckg.nw4.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20%E9%A6%99%E6%B8%AF%20%7C%20HKG%20%232
+hysteria2://4cd1091c-efa7-44ef-a24d-be4c0ec63f64@yellow-4hmq5ehr3ievlnabv8l2.concept7.ru:20443?sni=ru.mediavitrina.com&security=tls&pinSHA256=bf7bebeecc1878789d73090588553cc51b17fb3b64bcefb1a39f26426ac43281#4Sarina-7dc1f7c4df
+hy2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443?sni=de2.substituteme.space#%F0%9F%87%A9%F0%9F%87%AADE_10%7C1.7MB%2Fs
+hy2://5c02ab88-7b9c-11ea-8fc9-f23c913c8d2b@03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com:443?sni=03c584c0-tlsio0-tvvhcz-tl32.hk3.hyhuawei.com#%F0%9F%87%AD%F0%9F%87%B0%20%E9%A6%99%E6%B8%AF%20%7C%20HKG%20%2326
+hysteria2://a2313fba-74a6-11ed-a8bf-f23c91cfbbc9@7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com:443?sni=7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com&path=%2f#HK
+hysteria2://a2313fba-74a6-11ed-a8bf-f23c91cfbbc9@119.236.249.180:443?sni=7fd7c72c-tlsio0-trg4wh-z65w.hk3.hyhuawei.com&path=%2f#%F0%9F%8F%B3%EF%B8%8F%20ShatakVPN%20600654
