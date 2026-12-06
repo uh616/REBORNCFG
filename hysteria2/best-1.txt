@@ -1,5 +1,10 @@
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.174:443?sni=https%3A%2F%2Ft.me%2FWangCai2%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%AD%F0%9F%87%B0HK_%40WangCai_8
-hy2://LYJ3SvPxkqdHy1HvgeJcPfFU@kd1.kr.fastline0927.com:443?sni=kd1.kr.fastline0927.com#KR
-hy2://YlijfGmWucFyK7CWFSvhzNw9@103.246.219.152:443?sni=sky1.tw.fastline0927.com#TW
-hy2://YlijfGmWucFyK7CWFSvhzNw9@sky1.tw.fastline0927.com:443?sni=sky1.tw.fastline0927.com#TW
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&sni=promo.betust.net#@V2ray_Collector
+hysteria2://self:x6uDCwbYrdqPUcmotDvuGXOi@47.85.173.222:8444?security=tls&fm=%7B%7D&sni=vps.wannian.fun#4FreeIran-1f51fbdeb3
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@nl.alderfield.apruxdomain.xyz:443?sni=nl.alderfield.apruxdomain.xyz&security=tls#%5BOpenRay%5D%20%F0%9F%8C%90XX-1556
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?sni=ch.alderfield.apruxdomain.xyz&security=tls#@V2ray_Collector
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.56.187.52:443?sni=ex.physics.rest#EE
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?sni=se-reserv.alderfield.apruxdomain.xyz&security=tls#%5BOpenRay%5D%20%F0%9F%8C%90XX-1883
+hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=fi.alderfield.apruxdomain.xyz#@V2ray_Collector
+hy2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.42:8443?sni=speedtestmark.com#@FXxNET⚡️
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?security=tls&sni=promo.betust.net#@V2ray_Collector
+hysteria2://deveeJ4lIX5ijsl5NTg5_F4qf70aemVk_9g9@81.163.21.45:443?sni=vpn.line.sdcsduhsdhfgsdf.ru#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%5B%2ACIDR%5D
+hysteria2://dXaDUR0yWzHk-yA5rKbOo8TbiGoqDnrBgzr8@82.148.20.95:443?headerType=none&encryption=none&sni=vpn.line.sdcsduhsdhfgsdf.ru#tg:VLESSFORU
