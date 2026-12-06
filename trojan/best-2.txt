@@ -1,6 +1,10 @@
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@141.164.44.60:443?host=44-ml-2.ccc4vortex.top&path=%2Fimages&security=tls&sni=44-ml-2.ccc4vortex.top&type=ws#KR
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@2.26.61.126:443?host=uuu-2-8uuu.ccc3cosmo.top&path=%2Fimages&security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws#DE
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@5.45.119.170:8443?host=uuu-2-8uuu.ccc3cosmo.top&path=%2Fimages&security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws#EE
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@167.233.92.34:443?host=uuu-2-8uuu.ccc3cosmo.top&path=%2Fimages&security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws#DE
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@5.101.180.125:8443?host=uuu-2-8uuu.ccc3cosmo.top&path=%2Fimages&security=tls&sni=uuu-2-8uuu.ccc3cosmo.top&type=ws#EE
-trojan://918cca0d-641f-4160-b3d2-1e48c15d1dd0@167.71.50.110:443?host=hkk-2-8hhh.ccc3cosmo.top&path=%2Fimages&security=tls&sni=hkk-2-8hhh.ccc3cosmo.top&type=ws#DE
+trojan://------BanV2ray-------@oooooooooooooooo-00000000000000000.poki-pakipon.ir:57711?mode=gun&security=reality&pbk=nGBHollHWJxqRwTVBgsdU0DZZLVHexdntltRKyYNax4&fp=chrome&type=grpc&sni=yahoo.com#🇨🇭117017
+trojan://--------BanV2ray---------@mmmmmmmmmmmmmmmm-11111111111111111111111.poki-pakipon.ir:51104?mode=gun&security=reality&pbk=nGBHollHWJxqRwTVBgsdU0DZZLVHexdntltRKyYNax4&fp=chrome&type=grpc&sni=yahoo.com&sid=52a7aa2f4a#@filembad
+trojan://--------BanV2ray---------@mmmmmmmmmmmmmmmm-11111111111111111111111.poki-pakipon.ir:25238?mode=gun&security=reality&pbk=nGBHollHWJxqRwTVBgsdU0DZZLVHexdntltRKyYNax4&fp=chrome&type=grpc&sni=yahoo.com&sid=52a7aa2f4a#🇨🇭CH-🚀@VPNine1
+trojan://------------BanV2ray-----------@37.156.45.60:4384?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&mode=gun&security=reality&pbk=TbFPp3kXrmos-f7Cfpm21TZcFtAEJwsF_G9CABhIlUc&fp=firefox&spx=%2F4de517c4e954d88&type=grpc&sni=world.yahoo.com%3A443&sid=fc1849f57be0#
+trojan://9Dt_xYoKx_1Bqs0NFwCh503WH37kA9Wy@153.52.153.2:2084?security=reality&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&fp=chrome&type=grpc&serviceName=grpc-health-check&sni=login.vk.com&sid=58c5b3ee013bdc8f#SE
+trojan://SoftNetConnect@185.204.169.164:2087?mode=gun&security=reality&pbk=rR5VQnDatIXiWpvI3BtfUypXGWwXAXVEjyiB0aBgK1I&fp=chrome&spx=/&type=grpc&sni=www.yahoo.com&sid=160b91b3#@Golestan_VPN
+trojan://SoftNetConnect@194.5.192.89:2087?mode=gun&security=reality&authority=45.151.102.87&pbk=rR5VQnDatIXiWpvI3BtfUypXGWwXAXVEjyiB0aBgK1I&fp=chrome&spx=/&type=grpc&sni=www.yahoo.com&sid=160b91b3#کانال
+trojan://8fVr86nm9w_ckC3pD6c0oBvjmp8nZnwZ@138.124.245.62:2084?type=grpc&security=reality&sni=login.vk.com&pbk=Xx3r5KsSKa1I8O3avmwMbgXOWj_-MqiqzTO_7BzBxyU&sid=58c5b3ee013bdc8f&fp=chrome&serviceName=grpc-health-check#%5BOpenRay%5D%20%F0%9F%87%A8%F0%9F%87%ADCH-7
+trojan://3BLPOJr3OY@pl.scpnb.top:50191?mode=gun&security=reality&pbk=wJIhXHD_EuOXggJz8ad6Er_SdUUhsPg9rTYwkACmuU0&fp=chrome&spx=%2F&type=grpc&sni=cloudflare.com&sid=2e#Poland%20Cloudflare
+trojan://Fv7ogJ6vfz@209.200.246.53:36774/?type=grpc&sni=cloudflare.com&fp=chrome&security=reality&pbk=QX1ITiHw0tTKi5ouMn-6mE2-Hb0-gk25N67gP2sQ-nU&sid=3e#%F0%9F%8E%8456%40oneclickvpnkeys
