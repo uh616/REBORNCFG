@@ -1,10 +1,5 @@
-hy2://https://xship.top@starlink-ft.251313.xyz:443?sni=xship.top#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%2011
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&sni=promo.betust.net#@V2ray_Collector
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@nl.alderfield.apruxdomain.xyz:443?sni=nl.alderfield.apruxdomain.xyz&security=tls#%5BOpenRay%5D%20%F0%9F%8C%90XX-1581
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@ch.alderfield.apruxdomain.xyz:443?sni=ch.alderfield.apruxdomain.xyz&security=tls#@V2ray_Collector
-hysteria2://98dbcab7-e4e4-482e-bdf2-8da003bf11d4@135.126.63.155:443?security=tls&fm=%7B%7D&sni=berlin.stopurban.ru#Бесплатный
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@fi.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=fi.alderfield.apruxdomain.xyz#@V2ray_Collector
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@se-reserv.alderfield.apruxdomain.xyz:443?security=tls&alpn=h3&insecure=0&sni=se-reserv.alderfield.apruxdomain.xyz#@OutlineReleasedKey
-hy2://96c05d38-f509-4968-8970-4a11918983ec@177.202.65.183:443?sni=fi.alderfield.apruxdomain.xyz#FI
-hy2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443#%F0%9F%87%AF%F0%9F%87%B5238246%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FS
-hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@de2.stopurban.ru:5442?alpn=h3&security=tls&sni=fi.stopurban.ru#Бесплатный
+hy2://ed27e986-9002-4e0a-aa2a-4e278afa4ebc@84.32.54.215:443?sni=hy-us-102-154.w-mebel.pro#US
+hysteria2://2eb3f0d0-c59d-441d-8a62-566ed6367005@109.120.152.206:443?sni=ru-25-lz4j.new-wave-split.site#Бесплатный
+hysteria2://e2deb670-12ed-400b-b962-a8d7bedc4c25@de2.stopurban.ru:5442?sni=fi.stopurban.ru&security=tls#Бесплатный
+hysteria2://98dbcab7-e4e4-482e-bdf2-8da003bf11d4@berlin.stopurban.ru:443?alpn=h3&security=tls&sni=berlin.stopurban.ru#Бесплатный
+hysteria2://98dbcab7-e4e4-482e-bdf2-8da003bf11d4@135.126.63.155:443?security=tls&sni=berlin.stopurban.ru#Бесплатный
