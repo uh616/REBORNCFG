@@ -1,10 +1,5 @@
-hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#%F0%9F%95%B9%EF%B8%8F31%40oneclickvpnkeys
-hy2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?sni=edge1.oneokser.com#GB
-hy2://a297506d-7144-40dd-95a8-8f36294ca7ba@201.58.184.209:443?sni=de.alderfield.apruxdomain.xyz#DE
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?security=tls&insecure=0&sni=171.22.183.158#@V2ray_Collector
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?insecure=0&sni=promo.betust.net#%40vpnbaz
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat#%F0%9F%9A%B911%40oneclickvpnkeys
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?sni=dc1.evilnet.lat#%40VPsave%20%232
-hysteria2://ad34d129-3ba6-4c2b-a3d4-b0c05a05bca7@150.251.142.35:8443?sni=speedtestmark.com#NL
-hysteria2://9f1c560b-441f-40a4-a5fd-14b81b53838e@72.5.43.195:443?sni=buch-3.turbo-tunnel.com#%40VPsave%20%231
-hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443?sni=de2.substituteme.space#DE
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#Netherlands
+hy2://oracle_hy2_pass_2026@129.225.181.46:8443?sni=bing.com#%F0%9F%93%9796%40oneclickvpnkeys
+hy2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.42:8443?sni=speedtestmark.com#[🇱🇻]t.me/ConfigsHub
+hy2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?sni=8.211.175.236#%E2%AD%9594%40oneclickvpnkeys
+hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.58.68:443?sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%AC239376%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FS
