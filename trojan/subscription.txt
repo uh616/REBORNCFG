@@ -1,2 +1,1 @@
-trojan://42611d09-569f-4d3b-ab8b-6114e41e2aa1@us01.node.qixi.best:443?type=ws&path=%2Fdownload&host=us01.node.qixi.best&security=tls&sni=us01.node.qixi.best&fp=firefox#%F0%9F%87%BA%F0%9F%87%B8%20United%20States%2C%20Los%20Angeles%20%7C%20%5BBL%5D
-trojan://42611d09-569f-4d3b-ab8b-6114e41e2aa1@us02.node.qixi.best:443?type=ws&path=%2Fdownload&host=us02.node.qixi.best&security=tls&sni=us02.node.qixi.best&fp=firefox#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%A6%20%F0%9F%87%BA%F0%9F%87%B8%20%7C%20%5BBL%5D
+trojan://SvCfTrojanbcdd0a945ddc@proxy.csctvawtfagent.com:443?path=/trojan-cf&security=tls&insecure=0&host=proxy.csctvawtfagent.com&fp=chrome&type=ws&allowInsecure=0&sni=proxy.csctvawtfagent.com#@NexGozar

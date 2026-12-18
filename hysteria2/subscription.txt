@@ -1,9 +1,6 @@
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&insecure=0&sni=promo.betust.net#@OutlineReleasedKey
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443/?sni=dc1.evilnet.lat#@OutlineReleasedKey
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?insecure=0&sni=dc1.evilnet.lat#%40OutlineReleasedKey%20%233%203
+hy2://oracle_hy2_pass_2026@129.225.181.46:8443?sni=bing.com#%F0%9F%93%9796%40oneclickvpnkeys
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#NL
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=0&sni=dc1.evilnet.lat#%40OutlineReleasedKey%20%233
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?security=tls&alpn=h3&insecure=0&sni=mother-earth.fyi#@V2ray_Collector
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443#@OutlineReleasedKey
-hysteria2://4em6pSwp8V1an8JsuUmK@161.33.40.150:8443?sni=jp2v4.derekhuang.dpdns.org#JP
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&security=tls&sni=app.streamru30.net#@OutlineReleasedKey
+hy2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B124%40exclavevpn
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=160.187.100.109#%F0%9F%87%B9%F0%9F%87%BC205308%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FS
+hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@13.212.58.68:443?sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%AC239376%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FS
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.174:443?sni=https%3A%2F%2Ft.me%2Foneclickvpnkeys#%F0%9F%90%9961%40oneclickvpnkeys
