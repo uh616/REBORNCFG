@@ -1,4 +1,9 @@
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&insecure=0&sni=promo.betust.net#@OutlineReleasedKey
+hy2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8230832%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FL
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#NL
+hy2://gf1:gfhysteria2024@5.129.235.85:443?sni=www.linux.com#%F0%9F%87%B3%F0%9F%87%B1NL_1%7C1.7MB%2Fs
+hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@50.7.192.100:443?security=tls&insecure=0&sni=cdn.cloudapp.info#Бесплатный
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?insecure=0&sni=dc1.evilnet.lat#%40OutlineReleasedKey%20%233
+hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@cdn.cloudapp.info:443?security=tls&insecure=0&sni=cdn.cloudapp.info#Бесплатный
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?sni=https%3A%2F%2Ft.me%2Fclashv8%F0%9F%87%A8%F0%9F%87%B3#%E2%8F%B363%40oneclickvpnkeys
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?#%40OutlineReleasedKey%20%234
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&path=%2f#SG
-hy2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443#%40OutlineReleasedKey%20%238
