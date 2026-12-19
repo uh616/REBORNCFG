@@ -1,10 +1,8 @@
-hy2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%F0%9F%87%B3%F0%9F%87%B124%40exclavevpn
-hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@50.7.192.100:443?security=tls&insecure=0&sni=cdn.cloudapp.info#Бесплатный
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#NL
-hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@cdn.cloudapp.info:443?security=tls&insecure=0&sni=cdn.cloudapp.info#Бесплатный
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.29:443?sni=202.146.222.29#%F0%9F%A7%8538%40oneclickvpnkeys
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=vpn-tw-002.fastervpn.world#%F0%9F%87%B9%F0%9F%87%BCTW_1%7C3.9MB%2Fs
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?sni=dc1.evilnet.lat#%40OutlineReleasedKey%20%236
+hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@cdn.cloudapp.info:443?sni=cdn.cloudapp.info&security=tls&fm={}#Бесплатный
+hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat&insecure=0#DE
+hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@roast.cloudapp.info:443?security=tls&insecure=0&sni=roast.cloudapp.info#4Mohsen-93e358c5fe
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?#DE
-hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@217.60.94.247:443?sni=dc1.evilnet.lat#%F0%9F%92%A041%40oneclickvpnkeys
-hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@18.143.172.78:443?sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%AC239377%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FS
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&path=%2f#SG
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&security=tls&sni=app.streamru30.net#@OutlineReleasedKey
+hy2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?sni=8.211.175.236#%E2%AD%9594%40oneclickvpnkeys
