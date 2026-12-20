@@ -1,10 +1,7 @@
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443?sni=vpn-hk-004.fastervpn.world#%F0%9F%87%AD%F0%9F%87%B0238268%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FS
-hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@vpn-sg-001.fastervpn.world:443?sni=vpn-sg-001.fastervpn.world#A%20-%20%F0%9F%87%B8%F0%9F%87%AC%20SG%2001%20TG%3A%20%40nodpai
-hy2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%40OutlineReleasedKey%20%2310
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#NL
-hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@cdn.cloudapp.info:443?sni=cdn.cloudapp.info&security=tls&fm={}#Бесплатный
-hysteria2://8f8fff16-da19-4ad6-afe9-3d762806b15d@roast.cloudapp.info:443?security=tls&insecure=0&sni=roast.cloudapp.info#4Mohsen-93e358c5fe
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat&insecure=0#DE
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?security=tls&alpn=h3&insecure=0&sni=mother-earth.fyi#@V2ray_Collector
-hy2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls#Poland
+hy2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat#%40OutlineReleasedKey%20%232
+hy2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#NL
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=vpn-tw-002.fastervpn.world#%F0%9F%9B%B8100%40oneclickvpnkeys
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?sni=https%3A%2F%2Ft.me%2Fclashv8%F0%9F%87%A8%F0%9F%87%B3#%E2%8F%B363%40oneclickvpnkeys
 hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?#DE
+hy2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls#Poland
