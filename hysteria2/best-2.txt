@@ -1,3 +1,4 @@
-hy2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443?sni=hysteria2.local#%40VPsave
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=vpn-tw-002.fastervpn.world#5%F0%9F%92%88%40oneclickvpnkeys
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@dc1.evilnet.lat:443?#DE
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&insecure=0&sni=promo.betust.net#@OutlineReleasedKey
+hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@18.143.172.78:443?sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%AC239377%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FS
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&sni=app.streamru30.net#%40OutlineReleasedKey%20%234
+hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.57.204:443?sni=hy-us-102-154.w-mebel.pro#US
