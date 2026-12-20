@@ -1,2 +1,7 @@
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&insecure=0&sni=promo.betust.net#@OutlineReleasedKey
-hy2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443#%40OutlineReleasedKey%20%235
+hysteria2://432a6c28-d3f3-4738-9324-a94141ae01f4@88.216.57.204:443?sni=hy-us-102-154.w-mebel.pro&path=%2f#US
+hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.54.151:443?sni=hy-us-102-154.w-mebel.pro#US
+hysteria2://4a82826f-1721-4d9c-b654-2515983ee729@2.26.178.46:8443?sni=dehys.federal-usa.com#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%2C%20Jelgava%20%7C%20%5BBL%5D
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=vpn-tw-002.fastervpn.world#%F0%9F%90%B057%40oneclickvpnkeys
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.89:443?sni=https%3A%2F%2Ft.me%2Fclashv8%F0%9F%87%A8%F0%9F%87%B3#%F0%9F%87%AD%F0%9F%87%B0205301%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FS
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&path=%2f#SG
+hy2://432a6c28-d3f3-4738-9324-a94141ae01f4@84.32.23.103:443?sni=hy-direct-sg.w-mebel.pro#SG
