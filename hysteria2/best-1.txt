@@ -1,5 +1,1 @@
-hy2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443?sni=www.bing.com#%F0%9F%87%BA%F0%9F%87%B8230832%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FL
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-fr-001.fastervpn.world:443?sni=vpn-fr-001.fastervpn.world#%F0%9F%9A%B915%40oneclickvpnkeys
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&insecure=0&sni=promo.betust.net#@OutlineReleasedKey
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&path=%2f#SG
-hysteria2://77998cc6-8a4d-4251-b974-ebff48a84c4d@46.8.210.117:14231?security=tls&sni=work.sywl2live.us#%F0%9F%8C%90%20Anycast-IP%20%7C%20%F0%9F%87%A8%F0%9F%87%BF%20%F0%9F%87%AE%F0%9F%87%AA%20%5B%2ACIDR%5D
