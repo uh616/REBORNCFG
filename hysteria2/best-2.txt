@@ -1,4 +1,5 @@
-hy2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443#%F0%9F%87%AF%F0%9F%87%B5238246%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FS
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=vpn-tw-002.fastervpn.world#5%F0%9F%92%88%40oneclickvpnkeys
-hy2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?sni=promo.betust.net#%40vpnbaz
+hy2://2EeD-bWmZtzgHNfxBnUGWwwBOhPym0NjGkYVqOn8dvEIuTy6@16.216.65.131:8443?sni=video131.dxpros.space#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%20%231
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#NL
+hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@103.115.109.49:443?sni=https%3A#%F0%9F%A4%A996%40oneclickvpnkeys
+hy2://54d2f622-fd71-4f5f-8813-832b68f4ca3b@104.165.205.42:8443?sni=speedtestmark.com#[🇱🇻]t.me/ConfigsHub
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&path=%2f#SG
