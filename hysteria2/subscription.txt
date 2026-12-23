@@ -1,3 +1,8 @@
-hy2://qQe1z5kU8kN6SlKnDt9Ru3Qp@vpn-sg-001.fastervpn.world:443?sni=vpn-sg-001.fastervpn.world#%F0%9F%87%B8%F0%9F%87%ACSG_1%7C2.2MB%2Fs
-hy2://e795f042-4c9f-46d1-9d85-8816e0ff0cfb@fre.guren1.me:8443?sni=python.org#C%20-%20%F0%9F%87%AD%F0%9F%87%B0%20HK%2022%20TG%3A%20%40nodpai
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&insecure=0&sni=171.22.183.158#برای
+hysteria2://4afd4e1b1b0edd429b10d800a1cf64a7@47.89.232.46:8443?sni=hysteria2.local,us#%F0%9F%87%BA%F0%9F%87%B8249344%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me/S
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&insecure=0&sni=promo.betust.net#@OutlineReleasedKey
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?security=tls&sni=promo.betust.net#@OutlineReleasedKey
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#NL
+hysteria2://0eb8aa8e7d845ff385fb1f6307c8a95a@62.60.239.64:8443?sni=vienna.allgoodvpn.su#@V2ray_Collector
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@uk-tube-01.stre4m.net:13337?security=tls&alpn=h3&insecure=0&sni=mother-earth.fyi#@V2ray_Collector
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&insecure=0&sni=171.22.183.158#PL
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?alpn=h3&security=tls&sni=app.streamru30.net#@OutlineReleasedKey
