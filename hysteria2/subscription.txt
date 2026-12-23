@@ -1,6 +1,5 @@
+hy2://0b396097d052915ef304b40d2bda6a2d@179.254.94.184:8443#%40VPsave
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#NL
-hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&insecure=0&sni=promo.betust.net#@OutlineReleasedKey
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&insecure=0&sni=171.22.183.158#PL
-hy2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443?sni=promo.betust.net#%40OutlineReleasedKey%20%237
 hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?sni=app.streamru30.net&insecure=0#SG
 hysteria2://a2685b4e2d5255fa9e0badc996ec8fbc@5.187.3.230:8443?sni=de1.allgoodvpn.su#DE
