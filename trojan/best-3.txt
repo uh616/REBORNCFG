@@ -1,10 +1,10 @@
-trojan://---------BanV2ray------------@179.237.74.104:361?mode=gun&amp;security=reality&amp;pbk=STMSSr7TuNNj8icCvugzrXFg_OCQz7EinmUnSl8__yE&amp;fp=firefox&amp;spx=%2F0741da572c9d4fe&amp;type=grpc&amp;sni=world.yahoo.com%3A443&amp;sid=c9d8#[5][CH][0][TROJAN][None][prrofile_purple][2026-07-23][2026-12-22
-trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#FI
-trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ssl-ger.zorfel.ir:8443?security=reality&pbk=VEWqkVrE8xDGgnYuFuRnprmgV0u5UQiExEQciJr8piE&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=95ee3fed069cb99c#DE
-trojan://Masir_Sefid@84.234.31.249:443?security=reality&headerType=none&fp=chrome&type=tcp&sni=store.steampowered.com#CH
-trojan://F1V7MhBl382cAjQnT8MJ9y9DUSQ1uN2J@ssl-ger.zorfel.ir:8443?security=reality&pbk=VEWqkVrE8xDGgnYuFuRnprmgV0u5UQiExEQciJr8piE&host=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&headerType=none&fp=chrome&type=tcp&sni=play.google.com&sid=95ee3fed069cb99c#configraygan
+trojan://Masir_Sefid@84.234.31.249:443?security=reality&headerType=none&fp=chrome&type=tcp&sni=store.steampowered.com#@VpnCostumer+|+بیا+تو+وصل+باش+💙
+trojan://cEfvn-AQ3hGp2sM1-9pj6qpn-VX8qgj5@31.76.102.62:443?security=reality&pbk=yAJlHrab9FWfz9f6Ya4xsBaBjnPytEQFqpVgs1aPHB0&headerType=none&fp=chrome&type=tcp&sni=static.anmbl.com&sid=43dcff53849b81e6#@pass_net
 trojan://SoftNetConnect@178.104.213.121:8443?mode=auto&path=/&security=reality&pbk=OzvPvPpRJue41xrg3i2ye6I_NUWxpiRmJwysxM_OhBE&fp=chrome&spx=/&type=xhttp&sni=www.yahoo.com&sid=a9633ad7276e#𝐍𝐄𝐖
 trojan://SoftNetConnect@185.204.169.164:8443?security=reality&pbk=5FGOl7H4K-VOCZ48lIoizknLgL3Vn5FADs8bsCXKPW4&headerType=none&fp=chrome&spx=/&type=tcp&sni=www.yahoo.com&sid=ca14e14437#@Golestan_VPN
 trojan://SoftNetConnect@194.5.192.89:443?mode=auto&path=/&security=reality&pbk=pzGahS_T6emOUchRxzUgeL-2CEg2cuJs0-AxYtaK-ic&fp=chrome&spx=/&type=xhttp&sni=www.yahoo.com&sid=d591#کانال
 trojan://SoftNetConnect@45.151.102.87:8443?security=reality&pbk=5FGOl7H4K-VOCZ48lIoizknLgL3Vn5FADs8bsCXKPW4&headerType=none&fp=chrome&spx=/&type=tcp&sni=www.yahoo.com&sid=ca14e14437#کانال
 trojan://aQRciry3QFc6pQpyb2NhH7l5Mc9SPJRT@176.65.151.85:8443?security=reality&pbk=0wk-oMUSX2Qk044K1dpEac4X3MX-TrGzUaZi66zkDXI&headerType=&fp=chrome&type=tcp&sni=www.yahoo.com&sid=37829ba2#@v2ray313
+trojan://d02ee74b-e694-4f24-9262-fa36423b3fd8@ir.g-boot.ir:443?security=reality&pbk=KaVqOudPdBy9TIEDxGMN_fcOGlKJmNg2e2grikDJ2lE&headerType=none&fp=chrome&type=tcp&sni=www.yahoo.com&sid=9a597f16c2171bab#
+trojan://SoftNetConnect@185.204.169.164:443/?type=xhttp&sni=www.yahoo.com&fp=chrome&security=reality&pbk=pzGahS_T6emOUchRxzUgeL-2CEg2cuJs0-AxYtaK-ic&sid=d591#%40SONIC_2524%20%285%29
+trojan://a79760d9-f9e9-43cf-a1d5-61ed225d7e62@49.12.193.119:443?security=reality&sni=yahoo.com&type=tcp&fp=random&pbk=VEdfB9tka6Sry4ry3ooI2jrw2e2QGWGf_gMbBtiY2gc&sid=fc6248fb4124#🔒
