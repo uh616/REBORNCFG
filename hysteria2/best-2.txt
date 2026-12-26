@@ -1,5 +1,6 @@
-hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#NL
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443?security=tls&insecure=0&sni=promo.betust.net#@OutlineReleasedKey
 hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?security=tls&sni=promo.betust.net#@OutlineReleasedKey
-hy2://8045f409-8bee-4719-9ca0-724d851628a3@187.54.4.240:443?sni=bg-hy2.static-s3.org#BG
-hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?security=tls&sni=app.streamru30.net#SG
+hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@171.22.183.158:42848?insecure=0&security=tls&sni=171.22.183.158#NL
+hy2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#%F0%9F%95%B9%EF%B8%8F31%40oneclickvpnkeys
 hysteria2://04920673-035c-410d-94e4-5b1469d3fb6f@91.211.27.231:42848?security=tls&insecure=0&sni=171.22.183.158#PL
+hysteria2://ff7af332-575f-4078-b4cc-0c6945a90fa6@66.90.116.144:443?security=tls&sni=app.streamru30.net#SG
