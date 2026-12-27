@@ -1,3 +1,1 @@
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@209.50.228.248:2443?security=tls&insecure=0&sni=ma2.freeguard.org#@V2ray_Collector
-hy2://H7mP2xY9kJ4nQ8wR5tF6vB3z@202.146.222.54:443?sni=vpn-hk-004.fastervpn.world#%F0%9F%87%AD%F0%9F%87%B0238268%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FS
-hysteria2://38235e4f-28cd-40c3-9732-1c39c6fc51f9@45.150.38.245:443?sni=45.150.38.245&alpn=h3#%F0%9F%87%A6%F0%9F%87%B9%20Austria%20%5B%2ACIDR%5D
